@@ -1,0 +1,9 @@
+# Pipe Roll
+
+> Free browser arcade maze game from Tissue Paper Products. Guide the toilet-paper roll through pipe corridors, clear every suds dot and drain coin, and dodge four toilets with distinct chase behaviors.
+
+- Play: https://piperoll.tissuepaperproducts.com/
+- Publisher: Tissue Paper Products — https://tissuepaperproducts.com/
+- Languages: English, Spanish
+- Controls: touch (floating thumb stick / swipe), keyboard (arrows/WASD), gamepad
+- Price: free, no download, no account. High score and settings save in the browser.
